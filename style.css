@@ -527,18 +527,22 @@ td {
 }
 
 /* Lists */
+
 ul {
     margin-top: 15px;
-    text-align: left;
+    padding-left: 20px;  /* Proper bullet spacing */
 }
 
 ul li {
-    background: #1a1a1a;
-    padding: 8px 12px;
     margin-top: 6px;
-    border-radius: 8px;
 }
 
+/* Styled list ONLY for dashboard */
+.dashboard-card ul li {
+    background: #1a1a1a;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
 /* Table */
 table {
     width: 100%;
